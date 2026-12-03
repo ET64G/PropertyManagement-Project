@@ -24,4 +24,4 @@ class Config:
     SQLALCHEMY_ENGINE_OPTIONS = {"pool_pre_ping": True}
     UPLOAD_FOLDER = str(BASE_DIR / "uploads")
     MAX_CONTENT_LENGTH = 16 * 1024 * 1024
-    BRAND_NAME = "Hearth"
+    BRAND_NAME = "Wandsworth Property Management"
